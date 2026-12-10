@@ -21,7 +21,9 @@ arr3 = np.array([[[1,2,3],[4,5,6]],[[7,8,9],[1,2,3]]]) #3d array
 
 zeros = np.zeros([2,3])
 print(zeros)
+print("-------")
 random_arr = np.random.rand(2,2)
 print(random_arr)
+print("-------")
 eye = np.eye(3,3)
 print(eye)

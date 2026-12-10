@@ -41,7 +41,7 @@ plt.figure(figsize=(10,6))
 # ! Curve y =X^2
 
 def Curve(z):
-    return z**2
+    return z**2x
 
 x_val = np.linspace(-3,3,200)
 y_val = Curve(x_val)
